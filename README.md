@@ -1,5 +1,7 @@
 # Apartamento en 3D
 
+![Apartamento en 3D](social-preview.jpg)
+
 Modelo 3D interactivo del apartamento, reconstruido a escala desde el plano, para amoblarlo con muebles a escala y probar colores en los muros.
 
 **Ver en línea:** https://jsav90-ctrl.github.io/Trendum/
